@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.env
+.DS_Store
+*.pkl
+outputs/*.csv
+data/ae_data_processed.csv
+.ipynb_checkpoints/
+._*
+.DS_Store
+anaconda_projects/
+src/data/
+src/outputs/
+src/models/
